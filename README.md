@@ -29,9 +29,7 @@ To empower [who?] by providing [what?].
 ## 📅 Roadmap
 See full roadmap in `/docs/roadmap.md`
 
-## 🤝 How to Contribute
-Please read `CONTRIBUTING.md`
 
 ## 📬 Contact
-- GitHub: @yourusername
-- Email: your@email.com
+- GitHub: @mohamed-h-eng
+- Email: mohamedhany1615@gmail.com
